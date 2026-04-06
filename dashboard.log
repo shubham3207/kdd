@@ -1,0 +1,29 @@
+Dash is running on http://127.0.0.1:8050/
+
+ * Serving Flask app '<stdin>'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8050
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [04/Apr/2026 23:06:03] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Apr/2026 23:06:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Apr/2026 23:06:37] "GET /_dash-layout HTTP/1.1" 200 -
+127.0.0.1 - - [04/Apr/2026 23:06:37] "GET /_dash-dependencies HTTP/1.1" 200 -
+127.0.0.1 - - [04/Apr/2026 23:06:37] "[36mGET /_dash-component-suites/dash/dcc/async-graph.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Apr/2026 23:06:37] "[36mGET /_dash-component-suites/plotly/package_data/plotly.min.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Apr/2026 23:06:37] "POST /_dash-update-component HTTP/1.1" 200 -
+127.0.0.1 - - [05/Apr/2026 23:11:55] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [05/Apr/2026 23:11:55] "[36mGET /_dash-component-suites/dash/dcc/async-graph.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [05/Apr/2026 23:11:55] "[36mGET /_dash-component-suites/plotly/package_data/plotly.min.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [05/Apr/2026 23:11:55] "GET /_dash-layout HTTP/1.1" 200 -
+127.0.0.1 - - [05/Apr/2026 23:11:55] "GET /_dash-dependencies HTTP/1.1" 200 -
+127.0.0.1 - - [05/Apr/2026 23:11:55] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 200 -
+127.0.0.1 - - [05/Apr/2026 23:11:55] "GET /apple-touch-icon.png HTTP/1.1" 200 -
+127.0.0.1 - - [05/Apr/2026 23:11:55] "GET /_favicon.ico?v=2.17.0 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Apr/2026 23:11:55] "POST /_dash-update-component HTTP/1.1" 200 -
+127.0.0.1 - - [05/Apr/2026 23:36:14] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [05/Apr/2026 23:36:15] "GET /_dash-layout HTTP/1.1" 200 -
+127.0.0.1 - - [05/Apr/2026 23:36:15] "GET /_dash-dependencies HTTP/1.1" 200 -
+127.0.0.1 - - [05/Apr/2026 23:36:15] "[36mGET /_dash-component-suites/dash/dcc/async-graph.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [05/Apr/2026 23:36:15] "[36mGET /_dash-component-suites/plotly/package_data/plotly.min.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [05/Apr/2026 23:36:15] "POST /_dash-update-component HTTP/1.1" 200 -
